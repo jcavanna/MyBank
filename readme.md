@@ -126,8 +126,9 @@ Contraseña: Pass123
 
 ## 🧑‍💻 Autores
 
-**Elías Corti** — Desarrollador principal, lógica, documentación y estética.  
-**Joaquín Cavanna** — Coautor, validaciones, pruebas y arte ASCII.
+**Joaquín Cavanna** — Coautor, arquitectura, validaciones, pruebas, flujo del menú y experiencia de usuario.
+
+**Elías Corti** —   Coautor, arquitectura, lógica del sistema, documentación y diseño de interfaz por consola.
 
 ---
 
